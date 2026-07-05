@@ -13,20 +13,6 @@ The purpose of this repository is to demonstrate a modern design workflow where 
 
 This project was created using structured prompts inside Figma AI tools.
 
-The AI was guided with prompts to generate:
-
-- Design System
-- Color Palette
-- Typography
-- Grid System
-- Components
-- Layout Structure
-- Landing Pages
-- Dashboard Sections
-- Responsive Layouts
-- UI Patterns
-- Reusable Components
-
 AI was used as a productivity tool, while all design decisions, refinements, and validations were directed manually.
 
 ---
